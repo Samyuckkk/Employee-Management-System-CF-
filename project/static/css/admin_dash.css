@@ -1,0 +1,23 @@
+/* Full-page background same as HR dashboard */
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Audiowide&family=Playwrite+DE+SAS:wght@100..400&display=swap');
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Playwrite DE SAS", cursive;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    background-size: cover;
+}
+
+/* Center the heading */
+.centered-heading h1 {
+    color: white;
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+}
